@@ -1,0 +1,21 @@
+{
+  "name": "ai-team-director",
+  "displayName": "AI Team Director",
+  "version": "2.0.0",
+  "author": {
+    "name": "dichi1234",
+    "url": "https://github.com/dichi1234"
+  },
+  "homepage": "https://github.com/dichi1234/ai-team-director",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dichi1234/ai-team-director.git"
+  },
+  "description": "High-efficiency AI company orchestration plugin for Antigravity: hierarchical 4-tier routing, strict write-verify separation, 3-lane triage (Green/Standard/Red), 2-round circuit breaker, programmatic write-lock ledger, and <=50-line compressed review bundles across Codex, Claude, DeepSeek, and Hermes.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "按「分层开发」模式拆解当前需求：总经理定 5 行靶子、L1 施工并跑机械证人、Claude Sonnet 只读审计、总经理最终判审",
+    "对当前代码改动发起「压包终审」：生成 <=50 行审查包交 Claude Sonnet 与 Codex Astra 协审并由总经理裁决",
+    "对当前模块发起「三方会审」（Codex + Claude Sonnet + DeepSeek 并发只读审查）并由总经理汇总终审"
+  ]
+}

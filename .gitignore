@@ -1,0 +1,10 @@
+# Runtime ledgers & scratch artifacts
+.ai-team/
+*.log
+*.tmp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
